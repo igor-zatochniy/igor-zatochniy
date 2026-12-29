@@ -4,7 +4,7 @@
 
 ### SEO Automation Engineer · Go Developer
 
-**Technical SEO · SEO Automation · Go · Web Crawling · PostgreSQL · REST APIs**
+**Technical SEO · Go · Web Crawling · Search Console · GA4 · PostgreSQL**
 
 <p>
   <a href="https://igor-zatochniy.github.io/portfolio/">
@@ -24,36 +24,38 @@
 
 ## Про мене
 
-Поєдную 10 років досвіду в digital marketing та SEO з розробкою на Go. Створюю інструменти для технічного SEO-аудиту, web crawling, аналізу даних і автоматизації повторюваних перевірок.
+Маю 10 років досвіду в цифровому маркетингу та SEO. Розробляю на Go інструменти, які допомагають SEO-командам знаходити технічні проблеми, визначати пріоритети й перевіряти зміни перед релізом.
 
-Мій фокус - перетворювати SEO-завдання на зрозумілі workflows: зібрати дані, виявити технічні проблеми й підготувати звіт для подальших рішень. Розумію потреби SEO-команди та можу втілити їх у власному інструменті.
+## Що виправити насамперед?
 
-У розробці приділяю увагу надійності: automated tests, явному error handling, graceful shutdown, observability та відновленню після збоїв.
+У демомагазині на одній із 500 сторінок помилково додали `noindex`. За часткою сторінок ця проблема посідає [10-те місце](https://igor-zatochniy.github.io/portfolio/seo-revenue-tracker/fixes-by-pages.html). Якщо врахувати дохід сторінок, вона виходить [на перше місце](https://igor-zatochniy.github.io/portfolio/seo-revenue-tracker/fixes.html).
 
-## SEO automation у дії
+**SEO Auditor** знаходить проблему, а **SEO Revenue Tracker** зіставляє результати аудиту з даними Search Console та GA4. Так команда бачить, які сторінки варто перевірити першими.
 
-У [SEO Auditor](https://github.com/igor-zatochniy/seo-auditor) вже реалізовано:
+## SEO та e-commerce
 
-- **Технічний аудит:** Site Crawl або список URL, HTTP-статуси, redirects, metadata, canonical, robots directives та structured data.
-- **Аналіз структури:** XML sitemaps, граф внутрішніх посилань, click depth, broken links та orphan candidates у межах зібраного crawl.
-- **Звіти для роботи:** browser UI з пошуком і фільтрами, історія запусків у PostgreSQL та HTML/CSV export для подальшого аналізу.
-
-[Можливості та запуск](https://github.com/igor-zatochniy/seo-auditor#швидкий-старт-windows) · [Site Crawl](https://github.com/igor-zatochniy/seo-auditor#site-crawl) · [Межі статичного аналізу](https://github.com/igor-zatochniy/seo-auditor#межі-статичного-аналізу)
-
-## Основні проєкти
-
-| Проєкт | Завдання / користь | Engineering Highlights | Де перевірити |
+| Проєкт | Що робить | Engineering Highlights | Proof |
 |---|---|---|---|
-| **SEO Auditor** | Локальний інструмент технічного SEO-аудиту: Site Crawl, аналіз посилань, browser UI та HTML/CSV reports | Bounded worker pool · PostgreSQL leases/fencing · atomic crawl persistence · robots.txt policies · SSRF hardening | [Quick Start](https://github.com/igor-zatochniy/seo-auditor#швидкий-старт-windows) · [Site Crawl](https://github.com/igor-zatochniy/seo-auditor#site-crawl) · [Repository](https://github.com/igor-zatochniy/seo-auditor) |
+| **SEO Auditor** | Виконує 50 технічних перевірок, аналізує внутрішні посилання та складає план виправлень. Працює у Windows або Docker. | Bounded worker pool · PostgreSQL leases/fencing · per-host rate limiting · SSRF protection | [Windows Release](https://github.com/igor-zatochniy/seo-auditor/releases/latest) · [Демо](https://igor-zatochniy.github.io/portfolio/seo-auditor/) · [GitHub](https://github.com/igor-zatochniy/seo-auditor) |
+| **SEO Revenue Tracker** | Показує дохід з органічного пошуку для кожної сторінки та визначає пріоритет виправлень. | Search Console API · GA4 Data API · OAuth 2.0 · PostgreSQL · CRM CSV import | [Демо](https://igor-zatochniy.github.io/portfolio/seo-revenue-tracker/) · [Windows Release](https://github.com/igor-zatochniy/seo-revenue-tracker/releases/latest) · [GitHub](https://github.com/igor-zatochniy/seo-revenue-tracker) |
+| **SEO Release Guard** | Порівнює preview і production. Може заблокувати реліз через помилку в canonical або правилах індексації. | Go CLI · YAML rules · GitHub Actions · per-URL HTML report | [Звіт](https://github.com/igor-zatochniy/seo-release-guard/blob/main/docs/report.png) · [GitHub](https://github.com/igor-zatochniy/seo-release-guard) |
+| **E-commerce Feed Auditor** | Звіряє товарний фід із сайтом. Перевіряє, чи збігається варіант товару, перш ніж порівнювати ціни. | CSV/XML parsing · SKU/GTIN matching · JSON-LD Offers | [Демо](https://igor-zatochniy.github.io/ecom-feed-auditor/) · [GitHub](https://github.com/igor-zatochniy/ecom-feed-auditor) |
+
+[SEO Auditor у Telegram](https://t.me/seoauditor_ua_bot) сповіщає, якщо на головній сторінці з’явився `noindex` або `robots.txt` заблокував доступ до неї для Google. [Код бота](https://github.com/igor-zatochniy/seo-auditor-telegram-bot)
+
+## Інші проєкти на Go
+
+| Проєкт | Що робить | Engineering Highlights | Proof |
+|---|---|---|---|
 | **CryptoPulse Telegram Bot** | Telegram-бот для відстеження цін на криптовалюти й надсилання персональних сповіщень | Durable Telegram inbox · transactional reply outbox · leased/fenced delivery · graceful shutdown | [Live Bot](https://t.me/btc_eth_usdt_bot) · [Runbook](https://github.com/igor-zatochniy/cryptopulse-telegram-bot/blob/main/docs/operations.md) · [Repository](https://github.com/igor-zatochniy/cryptopulse-telegram-bot) |
 | **Site Checker** | Сервіс за розкладом перевіряє доступність сайтів, зберігає історію перевірок і створює сповіщення в разі збоїв | PostgreSQL job leases/fencing · RabbitMQ confirms/DLQ/retries · transactional alert outbox · Kubernetes manifests with optional KEDA worker scaling | [Interactive API Docs](https://igor-zatochniy.github.io/site-checker/) · [Demo](https://github.com/igor-zatochniy/site-checker/blob/main/docs/demo.md) · [Repository](https://github.com/igor-zatochniy/site-checker) |
-| **Folio** | Офлайн-плеєр для Windows. Озвучує книги й статті, підсвічує поточне речення та запам’ятовує, де ви зупинилися. | Go · Windows SAPI · WebView2 · потокове читання UTF-8 · локальний REST API та SSE | **[Завантажити Folio.exe](https://github.com/igor-zatochniy/tts-reader/releases/latest/download/Folio.exe)** (Windows x64) · [API](https://github.com/igor-zatochniy/tts-reader#local-rest-api) · [Fuzz Tests](https://github.com/igor-zatochniy/tts-reader#fuzzing) · [GitHub](https://github.com/igor-zatochniy/tts-reader) |
+| **Folio** | Читає книжки й статті вголос у Windows, підсвічує поточне речення та запам’ятовує, де ви зупинилися. | Streaming UTF-8 chunking · token-protected loopback REST/SSE API · coverage-guided fuzzing · validated progress recovery | [Windows Release](https://github.com/igor-zatochniy/tts-reader/releases/latest) · [API](https://github.com/igor-zatochniy/tts-reader#local-rest-api) · [Fuzz Tests](https://github.com/igor-zatochniy/tts-reader#fuzzing) · [GitHub](https://github.com/igor-zatochniy/tts-reader) |
 
 ## Ключові навички
 
 **Technical SEO:** `Crawling` · `HTTP & Redirects` · `Canonical` · `robots.txt` · `XML Sitemaps` · `Metadata` · `Internal Link Analysis` · `Structured Data`
 
-**Automation:** `HTML Parsing` · `API Integrations` · `Scheduled Jobs` · `HTML/CSV Reports`
+**SEO Automation:** `HTML Parsing` · `Search Console API` · `GA4 Data API` · `Scheduled Jobs` · `HTML/CSV Reports`
 
 **Backend:** `Go` · `net/http` · `REST APIs` · `context.Context` · `Concurrency` · `PostgreSQL` · `SQL`
 
@@ -75,6 +77,6 @@
 
 <div align="center">
 
-Відкритий до віддаленої роботи у **SEO Automation**, **Technical SEO** та **Go Development** для SEO-інструментів і marketing automation.
+Шукаю віддалену роботу як **SEO Automation Engineer** або **Go Developer** у команді, що створює інструменти для SEO та аналітики.
 
 </div>
