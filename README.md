@@ -41,7 +41,7 @@
 | **SEO Release Guard** | Порівнює preview і production. Може заблокувати реліз через помилку в canonical або правилах індексації. | Go CLI · YAML rules · GitHub Actions · per-URL HTML report | [Звіт](https://github.com/igor-zatochniy/seo-release-guard/blob/main/docs/report.png) · [GitHub](https://github.com/igor-zatochniy/seo-release-guard) |
 | **E-commerce Feed Auditor** | Звіряє товарний фід із сайтом. Перевіряє, чи збігається варіант товару, перш ніж порівнювати ціни. | CSV/XML parsing · SKU/GTIN matching · JSON-LD Offers | [Демо](https://igor-zatochniy.github.io/ecom-feed-auditor/) · [GitHub](https://github.com/igor-zatochniy/ecom-feed-auditor) |
 
-[SEO Auditor у Telegram](https://t.me/seoauditor_ua_bot) сповіщає, якщо на головній сторінці з’явився `noindex` або `robots.txt` заблокував доступ до неї для Google. [Код бота](https://github.com/igor-zatochniy/seo-auditor-telegram-bot)
+[SEO Auditor у Telegram](https://t.me/seoauditor_ua_bot?start=github) сповіщає, якщо на головній сторінці з’явився `noindex` або `robots.txt` заблокував доступ до неї для Google. [Код бота](https://github.com/igor-zatochniy/seo-auditor-telegram-bot)
 
 ## Інші проєкти на Go
 
