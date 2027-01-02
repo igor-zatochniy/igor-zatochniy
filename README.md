@@ -4,7 +4,7 @@
 
 ### SEO Automation Engineer · Go Developer
 
-**Technical SEO · Go · Web Crawling · Search Console · GA4 · PostgreSQL**
+**Technical SEO · AI Search · Go · Web Crawling · Search Console · GA4 · PostgreSQL**
 
 <p>
   <a href="https://igor-zatochniy.github.io/portfolio/">
@@ -36,7 +36,7 @@
 
 | Проєкт | Що робить | Engineering Highlights | Proof |
 |---|---|---|---|
-| **SEO Auditor** | Виконує 50 технічних перевірок, аналізує внутрішні посилання та складає план виправлень. Працює у Windows або Docker. | Bounded worker pool · PostgreSQL leases/fencing · per-host rate limiting · SSRF protection | [Windows Release](https://github.com/igor-zatochniy/seo-auditor/releases/latest) · [Демо](https://igor-zatochniy.github.io/portfolio/seo-auditor/) · [GitHub](https://github.com/igor-zatochniy/seo-auditor) |
+| **SEO Auditor** | Виконує 51 технічну перевірку, складає план виправлень і [PDF-звіт для клієнта](https://github.com/igor-zatochniy/seo-auditor/blob/main/docs/sample-report.pdf). Показує [AI-видимість](https://igor-zatochniy.github.io/portfolio/seo-auditor/#ai): які боти ChatGPT, Perplexity, Claude та Google можуть читати сайт і яка сторінка відповідає на запит. | Bounded worker pool · PostgreSQL leases/fencing · per-host rate limiting · SSRF protection | [Windows Release](https://github.com/igor-zatochniy/seo-auditor/releases/latest) · [Демо](https://igor-zatochniy.github.io/portfolio/seo-auditor/) · [GitHub](https://github.com/igor-zatochniy/seo-auditor) |
 | **SEO Revenue Tracker** | Показує дохід з органічного пошуку для кожної сторінки та визначає пріоритет виправлень. | Search Console API · GA4 Data API · OAuth 2.0 · PostgreSQL · CRM CSV import | [Демо](https://igor-zatochniy.github.io/portfolio/seo-revenue-tracker/) · [Windows Release](https://github.com/igor-zatochniy/seo-revenue-tracker/releases/latest) · [GitHub](https://github.com/igor-zatochniy/seo-revenue-tracker) |
 | **SEO Release Guard** | Порівнює preview і production. Може заблокувати реліз через помилку в canonical або правилах індексації. | Go CLI · YAML rules · GitHub Actions · per-URL HTML report | [Звіт](https://github.com/igor-zatochniy/seo-release-guard/blob/main/docs/report.png) · [GitHub](https://github.com/igor-zatochniy/seo-release-guard) |
 | **E-commerce Feed Auditor** | Звіряє товарний фід із сайтом. Перевіряє, чи збігається варіант товару, перш ніж порівнювати ціни. | CSV/XML parsing · SKU/GTIN matching · JSON-LD Offers | [Демо](https://igor-zatochniy.github.io/ecom-feed-auditor/) · [GitHub](https://github.com/igor-zatochniy/ecom-feed-auditor) |
@@ -54,6 +54,8 @@
 ## Ключові навички
 
 **Technical SEO:** `Crawling` · `HTTP & Redirects` · `Canonical` · `robots.txt` · `XML Sitemaps` · `Metadata` · `Internal Link Analysis` · `Structured Data`
+
+**AI Search (GEO):** `AI Crawler Access` · `Query-to-Page Mapping` · `Content Gaps` · `Citation Tracking` · `AI Bot Log Analysis`
 
 **SEO Automation:** `HTML Parsing` · `Search Console API` · `GA4 Data API` · `Scheduled Jobs` · `HTML/CSV Reports`
 
